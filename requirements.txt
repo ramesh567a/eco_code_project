@@ -1,0 +1,7 @@
+streamlit
+psutil
+pandas
+fastapi
+uvicorn
+sqlalchemy
+requests
